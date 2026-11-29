@@ -2,24 +2,34 @@ class Solution {
 public:
     vector<vector<int>> kClosest(vector<vector<int>>& points, int k) {
         int n = points.size();
-     priority_queue<pair<int,pair<int,int>>>maxh ;
+        int d = 0;
 
-     for(int i=0 ; i<n ; i++){
-        maxh.push({points[i][0]*points[i][0] + points[i][1]*points[i][1],
-          {points[i][0], points[i][1]}});
+        //priority_queue<int,vector<int>,greater<int>>pq;
 
-        if(maxh.size() > k) maxh.pop();
-     }
+        priority_queue<pair<int,int>>pq;
 
-     vector<vector<int>>ans;
+        for(int i=0 ; i<n ; i++){
 
-     while(maxh.size()>0){
-         ans.push_back({maxh.top().second.first,
-               maxh.top().second.second});
-          maxh.pop();
-     }
+                d = points[i][0]*points[i][0] + points[i][1]*points[i][1];
 
-     return ans ;
+                pq.push({d,i});
+
+        }
+
+        vector<vector<int>>ans;
+
+        while(pq.size()>k){
+            pq.pop();
+        }
+
+        while(!pq.empty()){
+            ans.push_back(points[pq.top().second]);
+            pq.pop();
+        }
+
+        return ans;
+        
+
 
     }
 };
