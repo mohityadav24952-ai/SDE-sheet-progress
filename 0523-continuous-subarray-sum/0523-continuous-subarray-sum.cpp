@@ -1,25 +1,35 @@
+
 class Solution {
 public:
     bool checkSubarraySum(vector<int>& nums, int k) {
-        unordered_map<int,int>mp; // bhai rem and index save karlete hai 
         int n = nums.size();
-        int sum=0;
-        int size = 0 ;
 
-        // edge case
+        unordered_map<long long, int> mp;
         mp[0] = -1;
 
-        for(int i=0 ; i<n ; i++){
-            sum += nums[i];
+        long long pref = 0;
 
-            if(mp.find(sum%k) != mp.end()){
-                size = i - mp[sum%k];
-                if(size >=2){
+        for (int i = 0; i < n; i++) {
+            pref += nums[i];
+
+            long long rem;
+
+            if (k == 0) {
+                rem = pref;
+            } else {
+                rem = pref % k;
+            }
+
+            if (mp.find(rem) != mp.end()) {
+                if (i - mp[rem] >= 2) {
                     return true;
                 }
+            } 
+            else {
+                mp[rem] = i;
             }
-            else mp[sum%k]=i;
         }
+
         return false;
     }
 };
