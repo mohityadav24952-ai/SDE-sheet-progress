@@ -1028,4 +1028,8 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0973-k-closest-points-to-origin) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
