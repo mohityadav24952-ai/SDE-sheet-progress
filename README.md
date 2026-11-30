@@ -105,6 +105,7 @@ travelling today so no Ques
 | [2381-shifting-letters-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2381-shifting-letters-ii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2574-left-and-right-sum-differences](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -266,6 +267,7 @@ travelling today so no Ques
 | [1871-jump-game-vii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1871-jump-game-vii) |
 | [1991-find-the-middle-index-in-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1991-find-the-middle-index-in-array) |
 | [2381-shifting-letters-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2381-shifting-letters-ii) |
+| [2574-left-and-right-sum-differences](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2574-left-and-right-sum-differences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3364-minimum-positive-sum-subarray) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3737-count-subarrays-with-majority-element-i) |
