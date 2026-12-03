@@ -303,6 +303,7 @@ travelling today so no Ques
 | [0993-cousins-in-binary-tree](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0993-cousins-in-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1306-jump-game-iii) |
@@ -710,6 +711,7 @@ travelling today so no Ques
 | [0783-minimum-distance-between-bst-nodes](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0993-cousins-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1306-jump-game-iii) |
@@ -861,6 +863,7 @@ travelling today so no Ques
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -875,6 +878,7 @@ travelling today so no Ques
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3620-network-recovery-pathways) |
 ## Number Theory
 |  |
@@ -1039,4 +1043,8 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0523-continuous-subarray-sum) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
