@@ -332,6 +332,7 @@ travelling today so no Ques
 | ------- |
 | [0031-next-permutation](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0031-next-permutation) |
 | [0141-linked-list-cycle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0234-palindrome-linked-list) |
 | [0658-find-k-closest-elements](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0658-find-k-closest-elements) |
@@ -472,6 +473,7 @@ travelling today so no Ques
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0234-palindrome-linked-list) |
@@ -487,6 +489,7 @@ travelling today so no Ques
 | [0073-set-matrix-zeroes](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0217-contains-duplicate) |
@@ -1117,4 +1120,5 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
