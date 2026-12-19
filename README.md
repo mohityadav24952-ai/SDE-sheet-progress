@@ -468,6 +468,7 @@ travelling today so no Ques
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0160-intersection-of-two-linked-lists) |
+| [0206-reverse-linked-list](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0206-reverse-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1019-next-greater-node-in-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Hash Table
@@ -949,6 +950,7 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0044-wildcard-matching) |
+| [0206-reverse-linked-list](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0231-power-of-two) |
 | [0486-predict-the-winner](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3483-unique-3-digit-even-numbers) |
