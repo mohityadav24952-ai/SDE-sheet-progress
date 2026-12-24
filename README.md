@@ -170,6 +170,7 @@ travelling today so no Ques
 | [0066-plus-one](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0486-predict-the-winner) |
@@ -1123,4 +1124,8 @@ travelling today so no Ques
 | ------- |
 | [0141-linked-list-cycle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0142-linked-list-cycle-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
