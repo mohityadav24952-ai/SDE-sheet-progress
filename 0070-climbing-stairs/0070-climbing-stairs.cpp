@@ -1,25 +1,20 @@
 class Solution {
 public:
-
-    int solve(int n , int t[]){
-
-        if(n<=2) return n ;
-
-        if(t[n]!=-1) return t[n];
-
-        return t[n]=solve(n-1,t)+solve(n-2,t);
-    }
-
-
     int climbStairs(int n) {
 
-        if(n<=2) return n;
+        int a =0;
+        int b = 1;
+        int i = n;
+        int c = 0;
 
-       int t[n+1];
+        while(i--){ 
+             c = a + b;
 
-        memset(t,-1,sizeof(t));
+            a = b;
+            b = c;
+        }
 
-        return solve(n,t);
+        return c;
         
     }
 };
