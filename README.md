@@ -169,6 +169,7 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0319-bulb-switcher) |
@@ -224,6 +225,7 @@ travelling today so no Ques
 | [0032-longest-valid-parentheses](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0118-pascals-triangle) |
@@ -1084,6 +1086,7 @@ travelling today so no Ques
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0509-fibonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
