@@ -13,6 +13,7 @@ travelling today so no Ques
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0084-largest-rectangle-in-histogram) |
@@ -227,6 +228,7 @@ travelling today so no Ques
 | [0032-longest-valid-parentheses](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0115-distinct-subsequences) |
@@ -652,6 +654,7 @@ travelling today so no Ques
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0085-maximal-rectangle) |
 | [0835-image-overlap](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0835-image-overlap) |
