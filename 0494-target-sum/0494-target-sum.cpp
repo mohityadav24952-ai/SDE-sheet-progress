@@ -1,48 +1,52 @@
 class Solution {
 public:
-    int findTargetSumWays(vector<int>& nums, int target) {
 
+   
+
+
+
+
+    int findTargetSumWays(vector<int>& nums, int target) {
         int n = nums.size();
 
-        // Total sum of array
-        int total = 0;
-        for(int i = 0; i < n; i++){
-            total += nums[i];
+        int tsum = accumulate(nums.begin(),nums.end(),0);
+
+        if((tsum + target)%2 !=0 ) return 0;
+
+        if(abs(target)> tsum) return 0;
+
+        int sum = (tsum + target)/2;
+
+        int t[n+1][sum+1];
+
+        t[0][0]=1;
+        
+
+        for(int j =0; j<sum+1 ; j++){
+             t[0][j]=0;
         }
 
-        // Impossible cases
-        if(abs(target) > total || (total + target) % 2 != 0){
-            return 0;
+        for(int i=0 ; i<n+1 ; i++){
+          t[i][0]=1;
         }
 
-        // Required subset sum
-        int sum = (total + target) / 2;
 
-        vector<vector<int>> t(n + 1, vector<int>(sum + 1, 0));        // LEARN THISSSSSSS WAYYY
+       for(int i=1 ; i<n+1 ; i++){
+        for(int j=0 ; j<sum+1 ; j++){
 
-        // Base cases
-        t[0][0] = 1;
-
-        for(int i = 1; i <= n; i++){
-            t[i][0] = 1;
-        }
-
-        // Count subsets having sum = sum
-        for(int i = 1; i <= n; i++){
-
-            for(int j = 0; j <= sum; j++){
-
-                // Pick + Not Pick
-                if(nums[i - 1] <= j){
-                    t[i][j] = t[i - 1][j] +
-                              t[i - 1][j - nums[i - 1]];
+               if (nums[i-1]<=j){
+                    t[i][j]=t[i-1][j-nums[i-1]] + t[i-1][j];
                 }
-                else{
-                    t[i][j] = t[i - 1][j];
+                else {
+                    t[i][j]=t[i-1][j];
                 }
-            }
         }
+       }
 
-        return t[n][sum];
+       return t[n][sum];
+
+
+
+
     }
 };
