@@ -1169,4 +1169,12 @@ travelling today so no Ques
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
