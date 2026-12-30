@@ -101,6 +101,7 @@ travelling today so no Ques
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1991-find-the-middle-index-in-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -403,6 +404,7 @@ travelling today so no Ques
 | [1871-jump-game-vii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1871-jump-game-vii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -541,6 +543,7 @@ travelling today so no Ques
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -611,6 +614,7 @@ travelling today so no Ques
 | [0692-top-k-frequent-words](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0692-top-k-frequent-words) |
 | [0992-subarrays-with-k-different-integers](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0992-subarrays-with-k-different-integers) |
 | [1267-count-servers-that-communicate](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Design
