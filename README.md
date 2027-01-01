@@ -841,6 +841,7 @@ travelling today so no Ques
 | [0230-kth-smallest-element-in-a-bst](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0268-missing-number](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0300-longest-increasing-subsequence) |
 | [0450-delete-node-in-a-bst](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0450-delete-node-in-a-bst) |
 | [0493-reverse-pairs](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0493-reverse-pairs) |
@@ -1178,4 +1179,8 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0494-target-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
