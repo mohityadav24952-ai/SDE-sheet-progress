@@ -17,6 +17,7 @@ travelling today so no Ques
 | [0064-minimum-path-sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -352,6 +353,7 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0160-intersection-of-two-linked-lists) |
@@ -683,6 +685,7 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0217-contains-duplicate) |
@@ -1185,4 +1188,12 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0278-first-bad-version) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
