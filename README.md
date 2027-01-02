@@ -9,6 +9,7 @@ travelling today so no Ques
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0049-group-anagrams](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0049-group-anagrams) |
@@ -352,6 +353,7 @@ travelling today so no Ques
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0141-linked-list-cycle) |
@@ -684,6 +686,7 @@ travelling today so no Ques
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/mohityadav24952-ai/SDE-sheet-progress/tree/master/0169-majority-element) |
